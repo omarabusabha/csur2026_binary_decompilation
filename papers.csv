@@ -1,0 +1,73 @@
+Section,Paper Title,System of the paper,Year,Conference,Conference Title (Long),Type
+3.1 Traditional Decompilation,A Human-Centric Approach For Binary Code Decompilation,Khaled Yakdan et al.,2018,PhD Dissertation,University of Bonn,PhD Dissertation
+3.1 Traditional Decompilation,A Methodology for Decompilation,DCC,1993,XIX / CLEI,XIX Conferencia Latinoamericana de Informatica,Conference
+3.1 Traditional Decompilation,A Refined Decompiler to Generate C Code with High Readability,Chen et al.,2013,SPE,Software: Practice and Experience,Journal
+3.1 Traditional Decompilation,Decompilation of Binary Programs,DCC,1995,SPE,Software: Practice and Experience,Journal
+3.1 Traditional Decompilation,Recompile: A Decompilation Framework for Static Analysis of Binaries,Recompile,2013,MALWARE,IEEE International Conference on Malicious and Unwanted Software,Conference
+3.1 Traditional Decompilation,Reverse compilation techniques,Cristina Cifuentes et al.,1995,PhD Dissertation,University of Queensland,PhD Dissertation
+3.1 Traditional Decompilation,Sound C Code Decompilation for a Subset of x86-64 Binaries,FoxDec,2020,SEFM,International Conference on Software Engineering and Formal Methods,Conference
+3.1 Traditional Decompilation,Static Single Assignment for Decompilation,van Emmerik et al.,2007,PhD Dissertation,University of Queensland,PhD Dissertation
+3.2 Dynamic Decompilation,Computer Security Analysis Through Decompi- lation and High-Level Debugging,UQBT,2001,WCRE,Working Conference on Reverse Engineering,Conference
+3.2 Dynamic Decompilation,Decomperson: How Humans Decompile and What We Can Learn from It,Decomperson,2022,USENIX,USENIX Security Symposium,Conference
+3.2 Dynamic Decompilation,Revenge Is a Dish Served Cold: Debug- Oriented Malware Decompilation and Reassembly,Revenge,2020,ROOTS,Reversing and Offensive-oriented Trends Symposium,Conference
+3.3 Byte-Equivalent Translation Decompilation,Evolving Exact Decompilation,BED,2018,NDSS BAR,NDSS Binary Analysis Research,Conference
+3.4 Neural Decompilation,Beyond the C: retargetable decompilation using neural machine translation,BTC,2022,NDSS BAR,NDSS Binary Analysis Research,Conference
+3.4 Neural Decompilation,Boosting Neural Networks to Decompile Optimized Binaries,NeurDP,2022,ACSAC,Annual Computer Security Applications Conference,Conference
+3.4 Neural Decompilation,Coda: an end-to-end neural program decompiler,Coda,2019,NeurIPS,Neural Information Processing Systems,Conference
+3.4 Neural Decompilation,LLM4Decompile: Decompiling Binary Code with Large Language Models,LLM4Decompile,2024,EMNLP,Empirical Methods in Natural Language Processing,Conference
+3.4 Neural Decompilation,N-Bref: A High-Fidelity Decompiler Exploiting Programming Structures,N-Bref,2021,ICLR,International Conference on Learning Representations,Conference
+3.4 Neural Decompilation,Neutron: An Attention-Based Neural Decompiler,Neutron,2021,Cybersecurity,Springer Cybersecurity Journal,Journal
+3.4 Neural Decompilation,SLaDe: A Portable Small Language Model Decompiler for Optimized Assembly,SLaDe,2024,CGO,International Symposium on Code Generation and Optimization,Conference
+3.4 Neural Decompilation,Using Recurrent Neural Networks for Decompilation,RNN-Dec,2018,SANER,"IEEE International Conference on Software Analysis, Evolution and Reengineering",Conference
+4.1 Type Recovery,{ TRex } : Practical Type Reconstruction for Binary Code,TRex,2025,USENIX,USENIX Security Symposium,Conference
+4.1 Type Recovery,Augmenting Decompiler Output with Learned Variable Names and Types,DIRTY,2022,USENIX,USENIX Security Symposium,Conference
+4.1 Type Recovery,Benchmarking Binary Type Inference Techniques in Decompilers,Soni et al.,2025,SURE,Workshop on Software Understanding and Reverse Engineering,Conference
+4.1 Type Recovery,Debin: Predicting Debug Information in Stripped Binaries,Debin,2018,CCS,ACM Conference on Computer and Communications Security,Conference
+4.1 Type Recovery,DRAGON: Predicting Decompiled Variable Data Types with Learned Confidence Estimates,DRAGON,2025,NDSS,Network and Distributed System Security Symposium,Conference
+4.1 Type Recovery,Inference of static semantics for incomplete C programs,PsycheC,2017,POPL,ACM SIGPLAN Symposium on Principles of Programming Languages,Conference
+4.1 Type Recovery,Neural Nets Can Learn Function Type Signatures from Binaries,EKLAVYA,2017,USENIX,USENIX Security Symposium,Conference
+4.1 Type Recovery,Osprey: Recovery of Variable and Data Structure via Probabilistic Analysis for Stripped Binary,Osprey,2021,S&P,IEEE Symposium on Security and Privacy,Conference
+4.1 Type Recovery,Polymorphic Type Inference for Machine Code,Retypd,2016,PLDI,ACM SIGPLAN Conference on Programming Language Design and Implementation,Conference
+4.1 Type Recovery,ReSym: Harnessing LLMs to Recover Variable and Data Structure Symbols from Stripped Binaries,ReSym,2024,CCS,ACM Conference on Computer and Communications Security,Conference
+4.1 Type Recovery,StateFormer: Fine-Grained Type Recovery from Binaries Using Generative State Modeling,StateFormer,2021,ESEC/FSE,ACM Joint European Software Engineering Conference and Symposium,Conference
+4.1 Type Recovery,Statistical Type Inference for Incomplete Programs,Stir,2023,ESEC/FSE,ACM Joint European Software Engineering Conference and Symposium,Conference
+4.1 Type Recovery,TYGR: Type Inference on Stripped Binaries Using Graph Neural Networks,TYGR,2024,USENIX,USENIX Security Symposium,Conference
+4.1 Type Recovery,Type Inference on Executable,Caballero et al.,2016,CSUR,ACM Computing Surveys,Journal
+4.1 Type Recovery,TypeMiner: Recovering Types in Binary Programs Using Machine Learning,TypeMiner,2019,DIMVA,Detection of Intrusions and Malware & Vulnerability Assessment,Conference
+4.1 Type Recovery,Unleashing the power of generative model in recovering variable names from stripped binary,GENNM,2025,NDSS,Network and Distributed System Security Symposium,Conference
+4.2 Control-Flow Structuring,"SoK: No Goto, No Cry? The Fairy Tale of Flawless Control-Flow Structuring",Behner et al.,2025,EuroS&P,IEEE European Symposium on Security and Privacy,Conference
+4.2 Control-Flow Structuring,A Comb for Decompiled C Code,Comb,2020,ASIA CCS,ACM Asia Conference on Computer and Communications Security,Conference
+4.2 Control-Flow Structuring,A Jump-Table-Agnostic Switch Recovery on ASTs,Switch-AST,2025,ICSME,USENIX Security Symposium,Conference
+4.2 Control-Flow Structuring,A structuring algorithm for decompilation,DCC,1993,XIX,XIX Conferencia Latinoamericana de Informatica,Conference
+4.2 Control-Flow Structuring,Ahoy Sailr! There is No Need to Dream of C: A Compiler-Aware Structuring Algorithm for Binary Decompilation,SAILR,2024,USENIX,USENIX Security Symposium,Conference
+4.2 Control-Flow Structuring,Native x86 Decompilation Using Semantics-Preserving Structural Analysis and Iterative Control-Flow Structuring,PhoeniX,2013,USENIX,USENIX Security Symposium,Conference
+4.2 Control-Flow Structuring,No more gotos: decompilation using pattern-independent control-flow structuring and semantic-preserving transformations,DREAM,2015,NDSS,Network and Distributed System Security Symposium,Conference
+4.3 Expression Simplification,dewolf: improving decompilation by leveraging user surveys,dewolf,2023,NDSS BAR,NDSS Binary Analysis Research,Conference
+4.3 Expression Simplification,Experiences in malware binary deobfuscation,Saïdi et al.,2010,VB,Virus Bulletin,Conference
+4.3 Expression Simplification,Helping Johnny to Analyze Malware: A Usability-Optimized Decompiler and Malware Analysis User Study,DREAM++,2016,S&P,IEEE Symposium on Security and Privacy,Conference
+4.4 Compiler Idiom Recovery,"PIdARCI: Using Assembly Instruction Patterns to Identify, Annotate, and Revert Compiler Idioms",PIdARCI,2021,PST,"International Conference on Privacy, Security and Trust",Conference
+4.4 Compiler Idiom Recovery,Reconstruction of instruction idioms in a retargetable decompiler,RetDec,2013,FedCSIS,Federated Conference on Computer Science and Information Systems,Conference
+4.5 Function Name Recovery,A Transformer-Based Function Symbol Name Inference Model from an Assembly Language for Binary Reversing,AsmDepictor,2023,ASIA CCS,ACM Asia Conference on Computer and Communications Security,Conference
+4.5 Function Name Recovery,Labeling Library Functions in Stripped Binaries,UNSTRIP,2011,PASTE,Workshop on Program Analysis for Software Tools and Engineering,Conference
+4.5 Function Name Recovery,Learning to Find Usages of Library Functions in Optimized Binaries,FUNCRE,TSE,IEEE Transactions on Software Engineering,Journal
+4.5 Function Name Recovery,Optimizing Decompiler Output by Eliminating Redundant Data Flow in Self-Recursive Inlining,Erase,2024,ICSME,International Conference on Software Maintenance and Evolution,Conference
+4.5 Function Name Recovery,Symlm: Predicting function names in stripped binaries via context-sensitive execution-aware code embeddings,SymLM,2022,CCS,ACM SIGSAC Conference on Computer and Communications Security,Conference
+4.6 Variable Name Recovery,"Len or Index or Count, Anything but v1: Predicting Variable Names in Decompilation Output with Transfer Learning",VarBERT,2024,S&P,IEEE Symposium on Security and Privacy,Conference
+4.6 Variable Name Recovery,Dire: A Neural Approach to Decompiled Identifier Naming,DIRE,2019,ASE,International Conference on Automated Software Engineering,Conference
+4.6 Variable Name Recovery,Suggesting Meaningful Variable Names for Decompiled Code: A Machine Translation Approach,SMT-based,2017,ESEC/FSE,ACM Joint European Software Engineering Conference and Symposium,Conference
+4.7 Code Refinement,ARMQwen2: Enhancing C Language Decompilation on ARM Platform Using Large Language Model,ARMQwen2,2025,ICIC,ACM Transactions on Software Engineering and Methodology,Journal
+4.7 Code Refinement,Decllm: Llm-augmented recompilable decompilation for enabling programmatic use of decompiled code,DecLLM,2025,ISSTA,ACM SIGSOFT International Symposium on Software Testing and Analysis,Conference
+4.7 Code Refinement,PseudoFix: Refactoring Distorted Structures in Decompiled C Pseudocode,PseudoFix,2025,ASE,IEEE/ACM International Conference on Automated Software Engineering,Conference
+4.8 Code Summarization,DeGPT: Optimizing Decompiler Output with LLM,DeGPT,2024,NDSS,Network and Distributed System Security Symposium,Conference
+4.8 Code Summarization,Extending source code pre-trained language models to summarise decompiled binaries,BinT5,2023,SANER,"IEEE International Conference on Software Analysis, Evolution and Reengineering",Conference
+4.8 Code Summarization,Hext5: Unified pre-training for stripped binary code information inference,HexT5,2023,ASE,IEEE/ACM International Conference on Automated Software Engineering,Conference
+6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope,2025,ASIA CCS,ACM Asia Conference on Computer and Communications Security,Conference
+6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong,2025,USENIX ATC,USENIX Annual Technical Conference,Conference
+6.1 Correctness Evaluation,D-Helix: A Generic Decompiler Testing Framework Using Symbolic Differentiation,D-Helix,2024,USENIX,USENIX Security Symposium,Conference
+6.1 Correctness Evaluation,Decompile-Bench: Million-Scale Binary-Source Function Pairs for Real-World Binary Decompilation,Decompile-Bench,2025,NeurIPS,Neural Information Processing Systems,Conference
+6.1 Correctness Evaluation,Evaluating the Effectiveness of Decompilers,DSmith,2024,ISSTA,ACM SIGSOFT International Symposium on Software Testing and Analysis,Conference
+6.1 Correctness Evaluation,FuzzFlesh: Randomised Testing of Decompilers via Control Flow Graph-Based Program Generation,FuzzFlesh,2025,ECOOP,European Conference on Object-Oriented Programming,Conference
+6.1 Correctness Evaluation,How Far We Have Come: Testing Decompilation Correctness of C Decompilers,DecFuzzer,2020,ISSTA,ACM SIGSOFT International Symposium on Software Testing and Analysis,Conference
+6.2 Usability Evaluation,A Taxonomy of C Decompiler Fidelity Issues,Codebook,2024,USENIX,USENIX Security Symposium,Conference
+6.2 Usability Evaluation,An Investigation of Online Reverse Engineering Community Discussions in the Context of Ghidra,Votipka et al.,2021,EuroS&P,IEEE European Symposium on Security and Privacy,Conference
+6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I,2024,FSE,ACM SIGSOFT International Symposium on the Foundations of Software Engineering,Conference
