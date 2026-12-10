@@ -495,8 +495,8 @@ expected_order = [
     "4.5 Function Name Recovery",
     "4.6 Variable Name Recovery",
     
-    "4.8 Code Refinement",
-    "4.7 Code Summarization",
+    "4.7 Code Refinement",
+    "4.8 Code Summarization",
 
     "6.1 Correctness Evaluation",
     "6.2 Usability Evaluation",
