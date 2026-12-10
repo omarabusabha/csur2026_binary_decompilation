@@ -1,0 +1,33 @@
+Tool,Model Type,Hidden Size,Model Category,Architecture,tool_key,Token Length,paper_key,System of the paper,Expected Sub Section
+N-Bref,Transformer,-,Generative,Encoder-Decoder,n-bref,,n-bref,N-Bref,3.4 Neural Decompilation
+Coda,RNN,-,Generative,Encoder-Decoder,coda,,coda,Coda,3.4 Neural Decompilation
+BTC,Transformer,512–768,Generative,Encoder-Decoder,btc,1776.0,btc,BTC,3.4 Neural Decompilation
+NeurDP,GNN,-,Generative,Encoder-Decoder,neurdp,,neurdp,NeurDP,3.4 Neural Decompilation
+Neutron,RNN,-,Generative,Encoder-Decoder,neutron,,neutron,Neutron,3.4 Neural Decompilation
+EKLAVYA,RNN,-,Discriminative,Encoder-only,eklavya,,eklavya,EKLAVYA,4.1 Type Recovery
+LLM4Decompile,LLM,4096,Generative,Decoder-only,llm4decompile,4096.0,llm4decompile,LLM4Decompile,3.4 Neural Decompilation
+DeGPT,LLM,-,Generative,Decoder-only,degpt,,degpt,DeGPT,4.7 Code Refinement
+SLaDe,Transformer,1024,Generative,Encoder-Decoder,slade,1024.0,slade,SLaDe,3.4 Neural Decompilation
+DIRE,Hybrid,-,Generative,Encoder-Decoder,dire,,dire,DIRE,4.6 Variable Name Recovery
+RNN-Dec,RNN,-,Generative,Encoder-Decoder,rnn-based,,rnn-based,RNN-Dec,3.4 Neural Decompilation
+SMT-based,Statistical MT,-,Generative,Non-Neural,smt-based,,smt-based,SMT-based,4.6 Variable Name Recovery
+FUNCRE,Transformer,-,Discriminative,Encoder-only,funcre,,funcre,FUNCRE,4.5 Function Name Recovery
+AsmDepictor,Transformer,512,Generative,Encoder-Decoder,asmdepictor,300.0,asmdepictor,AsmDepictor,4.5 Function Name Recovery
+VarBERT,Transformer,-,Discriminative,Encoder-only,varbert,800.0,varbert,VarBERT,4.6 Variable Name Recovery
+Erase,LLM,-,Generative,Decoder-only,erase,,erase,Erase,4.5 Function Name Recovery
+Stir,RNN,-,Generative,Encoder-Decoder,stir,1000.0,stir,Stir,4.1 Type Recovery
+DIRTY,Transformer,-,Generative,Encoder-Decoder,dirty,512.0,dirty,DIRTY,4.1 Type Recovery
+Debin,Tree-based,-,Discriminative,Non-Neural,debin,,debin,Debin,4.1 Type Recovery
+TYGR,GNN,-,Discriminative,Encoder-only,tygr,,tygr,TYGR,4.1 Type Recovery
+TypeMiner,Classical ML,-,Discriminative,Non-Neural,typeminer,,typeminer,TypeMiner,4.1 Type Recovery
+StateFormer,Transformer,-,Discriminative,Encoder-only,stateformer,,stateformer,StateFormer,4.1 Type Recovery
+ReSym,LLM,2816,Generative,Decoder-only,resym,8192.0,resym,ReSym,4.1 Type Recovery
+DRAGON,GNN,256,Discriminative,Encoder-only,dragon,,dragon,DRAGON,4.1 Type Recovery
+ARMQwen2,LLM,-,Generative,Decoder-only,armqwen2,,armqwen2,ARMQwen2,3.4 Neural Decompilation
+GENNM,LLM,-,Generative,Decoder-only,gennm,,gennm,GENNM,4.6 Variable Name Recovery
+PseudoFix,LLM,-,Generative,Decoder-only,pseudofix,,pseudofix,PseudoFix,4.7 Code Refinement
+BinT5,Transformer,-,Generative,Encoder-Decoder,bint5,512.0,bint5,BinT5,4.8 Code Summarization
+HexT5,Transformer,-,Generative,Encoder-Decoder,hext5,,hext5,HexT5,4.8 Code Summarization
+TypeForge,LLM,-,Generative,Decoder-only,typeforge,,typeforge,TypeForge,4.1 Type Recovery
+SymLM,Transformer,-,Discriminative,Encoder-only,symlm,,symlm,SymLM,4.5 Function Name Recovery
+DecLLM,LLM,-,Generative,Decoder-only,decllm,,decllm,DecLLM,4.7 Code Refinement

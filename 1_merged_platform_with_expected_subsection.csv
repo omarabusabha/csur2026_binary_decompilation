@@ -1,0 +1,121 @@
+Subsection,Paper Name,Year,ToolsUsed,paper_key,ToolsUsed_display,Expected Sub Section,Paper Title,System of the paper
+Tracers & Emulators,UPQT,2002,GDB,upqt,GDB,3.2 Dynamic Decompilation,Computer Security Analysis Through Decompi- lation and High-Level Debugging,UQBT
+Tracers & Emulators,Revenge,2020,GDB,revenge,GDB,3.2 Dynamic Decompilation,Revenge Is a Dish Served Cold: Debug- Oriented Malware Decompilation and Reassembly,Revenge
+Tracers & Emulators,Stateformer,2021,Unicorn,stateformer,Unicorn,4.1 Type Recovery,StateFormer: Fine-Grained Type Recovery from Binaries Using Generative State Modeling,StateFormer
+Tracers & Emulators,Bin2Wrong,2025,QEMU,bin2wrong,QEMU,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Tracers & Emulators,Bin2Wrong,2025,AFL-QEMU-Cov,bin2wrong,AFL-QEMU-Cov,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Tracers & Emulators,DecLLM,2025,ASan,decllm,ASan,4.7 Code Refinement,Decllm: Llm-augmented recompilable decompilation for enabling programmatic use of decompiled code,DecLLM
+Tracers & Emulators,DecLLM,2025,AFL++,decllm,AFL++,4.7 Code Refinement,Decllm: Llm-augmented recompilable decompilation for enabling programmatic use of decompiled code,DecLLM
+Solvers,DREAM++,2016,Z3,dream++,Z3,4.3 Expression Simplification,Helping Johnny to Analyze Malware: A Usability-Optimized Decompiler and Malware Analysis User Study,DREAM++
+Solvers,dewolf,2022,SymPy,dewolf,SymPy,4.3 Expression Simplification,dewolf: improving decompilation by leveraging user surveys,dewolf
+Solvers,D-HELIX,2024,Z3,d-helix,Z3,6.1 Correctness Evaluation,D-Helix: A Generic Decompiler Testing Framework Using Symbolic Differentiation,D-Helix
+Solvers,DiscScope,2025,angr,discscope,angr,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Solvers,foxdec,2025,Isabelle/HOL,foxdec,Isabelle/HOL,3.1 Traditional Decompilation,Sound C Code Decompilation for a Subset of x86-64 Binaries,FoxDec
+Parsers,DREAM,2015,Joern,dream,Joern,4.2 Control-Flow Structuring,No more gotos: decompilation using pattern-independent control-flow structuring and semantic-preserving transformations,DREAM
+Parsers,PsycheC,2017,Qt Creator,psychec,Qt Creator,4.1 Type Recovery,Inference of static semantics for incomplete C programs,PsycheC
+Parsers,Debin,2018,Pyelftools,debin,Pyelftools,4.1 Type Recovery,Debin: Predicting Debug Information in Stripped Binaries,Debin
+Parsers,BED,2018,Clang-mutate,bed,Clang-mutate,3.3 Byte-Equivalent Translation Decompilation,Evolving Exact Decompilation,BED
+Parsers,DECOMPERSON,2020,Tree-sitter,decomperson,Tree-sitter,3.2 Dynamic Decompilation,Decomperson: How Humans Decompile and What We Can Learn from It,Decomperson
+Parsers,AsmDepictor,2023,Pyelftools,asmdepictor,Pyelftools,4.5 Function Name Recovery,A Transformer-Based Function Symbol Name Inference Model from an Assembly Language for Binary Reversing,AsmDepictor
+Parsers,ReSym,2024,Pyelftools,resym,Pyelftools,4.1 Type Recovery,ReSym: Harnessing LLMs to Recover Variable and Data Structure Symbols from Stripped Binaries,ReSym
+Parsers,R2I,2024,Pycparser,r2i,Pycparser,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Parsers,DeGPT,2024,Cinspector,degpt,Cinspector,4.7 Code Refinement,DeGPT: Optimizing Decompiler Output with LLM,DeGPT
+Parsers,SAILR,2024,Joern,sailr,Joern,4.2 Control-Flow Structuring,Ahoy Sailr! There is No Need to Dream of C: A Compiler-Aware Structuring Algorithm for Binary Decompilation,SAILR
+Parsers,DiscScope,2025,DWARF API,discscope,DWARF API,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Parsers,Bin2Wrong,2025,Libclang,bin2wrong,Libclang,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Parsers,DRAGON,2025,Ghidra,dragon,Ghidra,4.1 Type Recovery,DRAGON: Predicting Decompiled Variable Data Types with Learned Confidence Estimates,DRAGON
+Parsers,Decompile-Bench,2025,Tree-sitter,decompile-bench,Tree-sitter,6.1 Correctness Evaluation,Decompile-Bench: Million-Scale Binary-Source Function Pairs for Real-World Binary Decompilation,Decompile-Bench
+Parsers,HexT5,2025,Pycparser,hext5,Pycparser,4.8 Code Summarization,Hext5: Unified pre-training for stripped binary code information inference,HexT5
+Parsers,HexT5,2025,srcML,hext5,srcML,4.8 Code Summarization,Hext5: Unified pre-training for stripped binary code information inference,HexT5
+Disassemblers,UNSTRIP,2011,IDA Pro,unstrip,IDA Pro,4.5 Function Name Recovery,Labeling Library Functions in Stripped Binaries,UNSTRIP
+Disassemblers,PhoeniX,2013,BAP,phoenix,BAP,4.2 Control-Flow Structuring,Native x86 Decompilation Using Semantics-Preserving Structural Analysis and Iterative Control-Flow Structuring,PhoeniX
+Disassemblers,REcompile,2013,IDA Pro,recompile,IDA Pro,3.1 Traditional Decompilation,Recompile: A Decompilation Framework for Static Analysis of Binaries,Recompile
+Disassemblers,DREAM,2015,IDA Pro,dream,IDA Pro,4.2 Control-Flow Structuring,No more gotos: decompilation using pattern-independent control-flow structuring and semantic-preserving transformations,DREAM
+Disassemblers,DREAM++,2016,IDA Pro,dream++,IDA Pro,4.3 Expression Simplification,Helping Johnny to Analyze Malware: A Usability-Optimized Decompiler and Malware Analysis User Study,DREAM++
+Disassemblers,RetDec,2017,Capstone,retdec,Capstone,4.4 Compiler Idiom Recovery,Reconstruction of instruction idioms in a retargetable decompiler,RetDec
+Disassemblers,EKLAVYA,2017,objdump,eklavya,objdump,4.1 Type Recovery,Neural Nets Can Learn Function Type Signatures from Binaries,EKLAVYA
+Disassemblers,Debin,2018,BAP,debin,BAP,4.1 Type Recovery,Debin: Predicting Debug Information in Stripped Binaries,Debin
+Disassemblers,TypeMiner,2019,IDA Pro,typeminer,IDA Pro,4.1 Type Recovery,TypeMiner: Recovering Types in Binary Programs Using Machine Learning,TypeMiner
+Disassemblers,Dire,2019,IDA Pro,dire,IDA Pro,4.6 Variable Name Recovery,Dire: A Neural Approach to Decompiled Identifier Naming,DIRE
+Disassemblers,Coda,2019,MIPT-MIPS,coda,MIPT-MIPS,3.4 Neural Decompilation,Coda: an end-to-end neural program decompiler,Coda
+Disassemblers,Coda,2019,REDasm,coda,REDasm,3.4 Neural Decompilation,Coda: an end-to-end neural program decompiler,Coda
+Disassemblers,Stateformer,2021,Capstone,stateformer,Capstone,4.1 Type Recovery,StateFormer: Fine-Grained Type Recovery from Binaries Using Generative State Modeling,StateFormer
+Disassemblers,OSPREY,2021,IDA Pro,osprey,IDA Pro,4.1 Type Recovery,Osprey: Recovery of Variable and Data Structure via Probabilistic Analysis for Stripped Binary,Osprey
+Disassemblers,N-Bref,2021,objdump,n-bref,objdump,3.4 Neural Decompilation,N-Bref: A High-Fidelity Decompiler Exploiting Programming Structures,N-Bref
+Disassemblers,PIdARCI,2021,SMDA,pidarci,SMDA,4.4 Compiler Idiom Recovery,"PIdARCI: Using Assembly Instruction Patterns to Identify, Annotate, and Revert Compiler Idioms",PIdARCI
+Disassemblers,NeurDP,2022,angr,neurdp,angr,3.4 Neural Decompilation,Boosting Neural Networks to Decompile Optimized Binaries,NeurDP
+Disassemblers,DECOMPERSON,2022,Capstone,decomperson,Capstone,3.2 Dynamic Decompilation,Decomperson: How Humans Decompile and What We Can Learn from It,Decomperson
+Disassemblers,AsmDepictor,2022,IDA Pro,asmdepictor,IDA Pro,4.5 Function Name Recovery,A Transformer-Based Function Symbol Name Inference Model from an Assembly Language for Binary Reversing,AsmDepictor
+Disassemblers,ARMQwen2,2025,arm-linux-objdump,armqwen2,arm-linux-objdump,3.4 Neural Decompilation,ARMQwen2: Enhancing C Language Decompilation on ARM Platform Using Large Language Model,ARMQwen2
+Decompilers,SMT-based,2017,Hex-Rays,smt-based,Hex-Rays,4.6 Variable Name Recovery,Suggesting Meaningful Variable Names for Decompiled Code: A Machine Translation Approach,SMT-based
+Decompilers,DecFuzzer,2020,Hex-Rays,decfuzzer,Hex-Rays,6.1 Correctness Evaluation,How Far We Have Come: Testing Decompilation Correctness of C Decompilers,DecFuzzer
+Decompilers,DecFuzzer,2020,JEB3,decfuzzer,JEB3,6.1 Correctness Evaluation,How Far We Have Come: Testing Decompilation Correctness of C Decompilers,DecFuzzer
+Decompilers,DecFuzzer,2020,Ghidra,decfuzzer,Ghidra,6.1 Correctness Evaluation,How Far We Have Come: Testing Decompilation Correctness of C Decompilers,DecFuzzer
+Decompilers,DecFuzzer,2020,RetDec,decfuzzer,RetDec,6.1 Correctness Evaluation,How Far We Have Come: Testing Decompilation Correctness of C Decompilers,DecFuzzer
+Decompilers,FUNCRE,2021,Ghidra,funcre,Ghidra,4.5 Function Name Recovery,Learning to Find Usages of Library Functions in Optimized Binaries,FUNCRE
+Decompilers,Votipka et al.,2021,Ghidra,votipka et al,Ghidra,6.2 Usability Evaluation,An Investigation of Online Reverse Engineering Community Discussions in the Context of Ghidra,Votipka et al.
+Decompilers,DIRTY,2022,Hex-Rays,dirty,Hex-Rays,4.1 Type Recovery,Augmenting Decompiler Output with Learned Variable Names and Types,DIRTY
+Decompilers,ReSym,2024,Hex-Rays,resym,Hex-Rays,4.1 Type Recovery,ReSym: Harnessing LLMs to Recover Variable and Data Structure Symbols from Stripped Binaries,ReSym
+Decompilers,DeGPT,2024,Hex-Rays,degpt,Hex-Rays,4.7 Code Refinement,DeGPT: Optimizing Decompiler Output with LLM,DeGPT
+Decompilers,DeGPT,2024,Binary Ninja,degpt,Binary Ninja,4.7 Code Refinement,DeGPT: Optimizing Decompiler Output with LLM,DeGPT
+Decompilers,DeGPT,2024,Ghidra,degpt,Ghidra,4.7 Code Refinement,DeGPT: Optimizing Decompiler Output with LLM,DeGPT
+Decompilers,VarBERT,2024,Hex-Rays,varbert,Hex-Rays,4.6 Variable Name Recovery,"Len or Index or Count, Anything but v1: Predicting Variable Names in Decompilation Output with Transfer Learning",VarBERT
+Decompilers,VarBERT,2024,Ghidra,varbert,Ghidra,4.6 Variable Name Recovery,"Len or Index or Count, Anything but v1: Predicting Variable Names in Decompilation Output with Transfer Learning",VarBERT
+Decompilers,Codebook,2024,Hex-Rays,codebook,Hex-Rays,6.2 Usability Evaluation,A Taxonomy of C Decompiler Fidelity Issues,Codebook
+Decompilers,Codebook,2024,Binary Ninja,codebook,Binary Ninja,6.2 Usability Evaluation,A Taxonomy of C Decompiler Fidelity Issues,Codebook
+Decompilers,Codebook,2024,Ghidra,codebook,Ghidra,6.2 Usability Evaluation,A Taxonomy of C Decompiler Fidelity Issues,Codebook
+Decompilers,Codebook,2024,angr,codebook,angr,6.2 Usability Evaluation,A Taxonomy of C Decompiler Fidelity Issues,Codebook
+Decompilers,R2I,2024,Hex-Rays,r2i,Hex-Rays,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,R2I,2024,Binary Ninja,r2i,Binary Ninja,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,R2I,2024,Ghidra,r2i,Ghidra,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,R2I,2024,RetDec,r2i,RetDec,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,R2I,2024,radare2,r2i,radare2,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,R2I,2024,angr,r2i,angr,6.3 Readability Evaluation,R2I: a relative readability metric for decompiled code,R2I
+Decompilers,D-HELIX,2024,Ghidra,d-helix,Ghidra,6.1 Correctness Evaluation,D-Helix: A Generic Decompiler Testing Framework Using Symbolic Differentiation,D-Helix
+Decompilers,D-HELIX,2024,angr,d-helix,angr,6.1 Correctness Evaluation,D-Helix: A Generic Decompiler Testing Framework Using Symbolic Differentiation,D-Helix
+Decompilers,DSmith,2024,Hex-Rays,dsmith,Hex-Rays,6.1 Correctness Evaluation,Evaluating the Effectiveness of Decompilers,DSmith
+Decompilers,DSmith,2024,Binary Ninja,dsmith,Binary Ninja,6.1 Correctness Evaluation,Evaluating the Effectiveness of Decompilers,DSmith
+Decompilers,DSmith,2024,Ghidra,dsmith,Ghidra,6.1 Correctness Evaluation,Evaluating the Effectiveness of Decompilers,DSmith
+Decompilers,DSmith,2024,RetDec,dsmith,RetDec,6.1 Correctness Evaluation,Evaluating the Effectiveness of Decompilers,DSmith
+Decompilers,Erase,2024,Hex-Rays,erase,Hex-Rays,4.5 Function Name Recovery,Optimizing Decompiler Output by Eliminating Redundant Data Flow in Self-Recursive Inlining,Erase
+Decompilers,Erase,2024,Ghidra,erase,Ghidra,4.5 Function Name Recovery,Optimizing Decompiler Output by Eliminating Redundant Data Flow in Self-Recursive Inlining,Erase
+Decompilers,DiscScope,2025,Hex-Rays,discscope,Hex-Rays,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Decompilers,DiscScope,2025,Ghidra,discscope,Ghidra,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Decompilers,DiscScope,2025,angr,discscope,angr,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Decompilers,Bin2Wrong,2025,Binary Ninja,bin2wrong,Binary Ninja,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,angr,bin2wrong,angr,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,Ghidra,bin2wrong,Ghidra,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,Reko,bin2wrong,Reko,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,Relyze,bin2wrong,Relyze,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,RetDec,bin2wrong,RetDec,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,Bin2Wrong,2025,rev.ng,bin2wrong,rev.ng,6.1 Correctness Evaluation,Bin2Wrong: A Unified Fuzzing Framework for Uncovering Semantic Errors in Binary-to-C Decompilers,Bin2Wrong
+Decompilers,DRAGON,2025,Ghidra,dragon,Ghidra,4.1 Type Recovery,DRAGON: Predicting Decompiled Variable Data Types with Learned Confidence Estimates,DRAGON
+Decompilers,Decompile-Bench,2025,Hex-Rays,decompile-bench,Hex-Rays,6.1 Correctness Evaluation,Decompile-Bench: Million-Scale Binary-Source Function Pairs for Real-World Binary Decompilation,Decompile-Bench
+Decompilers,Decompile-Bench,2025,Ghidra,decompile-bench,Ghidra,6.1 Correctness Evaluation,Decompile-Bench: Million-Scale Binary-Source Function Pairs for Real-World Binary Decompilation,Decompile-Bench
+Decompilers,DecLLM,2025,Hex-Rays,decllm,Hex-Rays,4.7 Code Refinement,Decllm: Llm-augmented recompilable decompilation for enabling programmatic use of decompiled code,DecLLM
+Decompilers,DecLLM,2025,Ghidra,decllm,Ghidra,4.7 Code Refinement,Decllm: Llm-augmented recompilable decompilation for enabling programmatic use of decompiled code,DecLLM
+Decompilers,Switch-AST,2025,Hex-Rays,switch-ast,Hex-Rays,4.2 Control-Flow Structuring,A Jump-Table-Agnostic Switch Recovery on ASTs,Switch-AST
+Decompilers,Switch-AST,2025,Ghidra,switch-ast,Ghidra,4.2 Control-Flow Structuring,A Jump-Table-Agnostic Switch Recovery on ASTs,Switch-AST
+Decompilers,TRex,2025,Ghidra,trex,Ghidra,4.1 Type Recovery,{ TRex } : Practical Type Reconstruction for Binary Code,TRex
+Decompilers,ARMQwen2,2025,Ghidra,armqwen2,Ghidra,3.4 Neural Decompilation,ARMQwen2: Enhancing C Language Decompilation on ARM Platform Using Large Language Model,ARMQwen2
+Decompilers,GENNM,2025,Hex-Rays,gennm,Hex-Rays,4.6 Variable Name Recovery,Unleashing the power of generative model in recovering variable names from stripped binary,GENNM
+Decompilers,PseudoFix,2025,IDA Pro,pseudofix,IDA Pro,4.7 Code Refinement,PseudoFix: Refactoring Distorted Structures in Decompiled C Pseudocode,PseudoFix
+Decompilers,PseudoFix,2025,Ghidra,pseudofix,Ghidra,4.7 Code Refinement,PseudoFix: Refactoring Distorted Structures in Decompiled C Pseudocode,PseudoFix
+Decompilers,FuzzFlesh,2025,Ghidra,fuzzflesh,Ghidra,6.1 Correctness Evaluation,FuzzFlesh: Randomised Testing of Decompilers via Control Flow Graph-Based Program Generation,FuzzFlesh
+Decompilers,BinT5,2025,Ghidra,bint5,Ghidra,4.8 Code Summarization,Extending source code pre-trained language models to summarise decompiled binaries,BinT5
+Decompilers,HexT5,2025,Hex-Rays,hext5,Hex-Rays,4.8 Code Summarization,Hext5: Unified pre-training for stripped binary code information inference,HexT5
+Binary Lifters,Phoenix,2013,BAP,phoenix,BAP,4.2 Control-Flow Structuring,Native x86 Decompilation Using Semantics-Preserving Structural Analysis and Iterative Control-Flow Structuring,PhoeniX
+Binary Lifters,Retypd,2016,CodeSurfer,retypd,CodeSurfer,4.1 Type Recovery,Polymorphic Type Inference for Machine Code,Retypd
+Binary Lifters,Debin,2017,BAP,debin,BAP,4.1 Type Recovery,Debin: Predicting Debug Information in Stripped Binaries,Debin
+Binary Lifters,FoxDec,2020,angr,foxdec,angr,3.1 Traditional Decompilation,Sound C Code Decompilation for a Subset of x86-64 Binaries,FoxDec
+Binary Lifters,Combing,2020,rev.ng,combing,rev.ng,4.2 Control-Flow Structuring,A Comb for Decompiled C Code,Comb
+Binary Lifters,Neutron,2021,angr,neutron,angr,3.4 Neural Decompilation,Neutron: An Attention-Based Neural Decompiler,Neutron
+Binary Lifters,dewolf,2023,Binary Ninja,dewolf,Binary Ninja,4.3 Expression Simplification,dewolf: improving decompilation by leveraging user surveys,dewolf
+Binary Lifters,TYGR,2024,angr,tygr,angr,4.1 Type Recovery,TYGR: Type Inference on Stripped Binaries Using Graph Neural Networks,TYGR
+Binary Lifters,SAILR,2024,angr,sailr,angr,4.2 Control-Flow Structuring,Ahoy Sailr! There is No Need to Dream of C: A Compiler-Aware Structuring Algorithm for Binary Decompilation,SAILR
+Binary Lifters,DiscScope,2025,angr,discscope,angr,6.1 Correctness Evaluation,An Empirical Study of C Decompilers: Performance Metrics and Error Taxonomy,DiscScope
+Binary Lifters,Switch-AST,2025,Binary Ninja,switch-ast,Binary Ninja,4.2 Control-Flow Structuring,A Jump-Table-Agnostic Switch Recovery on ASTs,Switch-AST
+Binary Lifters,TRex,2025,Ghidra,trex,Ghidra,4.1 Type Recovery,{ TRex } : Practical Type Reconstruction for Binary Code,TRex
+Binary Lifters,TypeForge,2025,Ghidra,typeforge,Ghidra,4.1 Type Recovery,TypeForge: Synthesizing and Selecting Best-Fit Composite Data Types for Stripped Binaries,TypeForge
+Parsers,TypeForge,2025,Tree-sitter,typeforge,Tree-sitter,4.1 Type Recovery,TypeForge: Synthesizing and Selecting Best-Fit Composite Data Types for Stripped Binaries,TypeForge
+Decompilers,TypeForge,2025,Ghidra,typeforge,Ghidra,4.1 Type Recovery,TypeForge: Synthesizing and Selecting Best-Fit Composite Data Types for Stripped Binaries,TypeForge
