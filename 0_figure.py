@@ -18,7 +18,7 @@ plt.rcParams.update({
 
 
 # Load the CSV
-df = pd.read_csv("0_paper_analysis_26_final1.csv")
+df = pd.read_csv("0_paper_analysis_26_final.csv")
 
 
 # --- Prepare Data 1: Yearly Journal vs Conference vs PhD dissertation ---
@@ -176,6 +176,10 @@ fig.text(
 
 ax2.set_ylabel("Venue")
 ax2.grid(axis='x', linestyle='--', linewidth=1)
+
+ax2.set_xlim(0, 10)
+ax2.set_xticks(np.arange(0, 11, 2))
+
 
 plt.savefig("0_timeline_and_distribution_conferences.png", dpi=600)
 
