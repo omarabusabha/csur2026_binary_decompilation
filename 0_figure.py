@@ -18,7 +18,7 @@ plt.rcParams.update({
 
 
 # Load the CSV
-df = pd.read_csv("0_paper_analysis_26_final.csv")
+df = pd.read_csv("0_paper_analysis_26_final1.csv")
 
 
 # --- Prepare Data 1: Yearly Journal vs Conference vs PhD dissertation ---
